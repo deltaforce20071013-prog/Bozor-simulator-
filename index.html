@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#17251e"><title>BOZOR SIMULATOR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading"><div class="brand">BOZOR SIMULATOR</div><div class="load-track"><i id="loadFill"></i></div><span id="loadText">Yuklanmoqda 0%</span></div>
+<div id="menu" class="screen hidden"><div class="menu-card"><div class="eyebrow">SAMARQAND • HAYOT SIMULYATORI</div><h1>BOZOR<br><em>SIMULATOR</em></h1><p>Oddiy bozor hayoti. Savdo, xaridorlar va kundalik ishlar.</p><button id="newGame">YANGI O‘YIN</button><button id="continueGame" class="secondary">DAVOM ETISH</button><button id="settingsBtn" class="secondary">SOZLAMALAR</button><small>Ilk sinov versiyasi • 0.1.0</small></div></div>
+<div id="category" class="screen hidden"><div class="panel"><button class="back" id="backMenu">← ORQAGA</button><h2>Faoliyat turini tanlang</h2><p>Bozorda nimadan boshlaysiz?</p><div id="categories" class="choices"></div><button id="startGame">BOZORGA KIRISH</button></div></div>
+<div id="settings" class="screen hidden"><div class="panel"><button class="back" id="backSettings">← ORQAGA</button><h2>Sozlamalar</h2><label>Grafika <select id="quality"><option value="high">Yuqori</option><option value="medium" selected>O‘rta</option><option value="low">Past</option></select></label><p class="hint">Telefon qizisa, grafikani Past holatiga o‘tkazing.</p></div></div>
+<div id="hud" class="hidden"><div class="topbar"><b>BOZOR • 08:00</b><span id="activity">Faoliyat: kiyim-kechak</span><button id="exitGame">☰</button></div><div class="help">Yurish: chap tomondagi boshqaruv<br>Kamerani aylantirish: ekranning o‘ng tomoni</div><div id="stick"><div id="stickKnob"></div></div><div class="cameraBtns"><button id="cameraBtn">FPP</button><button id="interactBtn">ALOQA</button></div></div>
+<div id="toast"></div>
+<script type="module" src="game.js"></script>
+</body></html>
